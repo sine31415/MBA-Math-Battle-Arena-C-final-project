@@ -196,11 +196,20 @@ MBA/
 
 Keep the `Assets` directory available relative to the application's working directory.
 
-## Download
+## Download & Play
 
-A packaged Windows release is planned.
+[![Download](https://img.shields.io/badge/Download-MBA%20v0.2.1-brightgreen?style=for-the-badge&logo=windows)](https://github.com/sine31415/MBA-Math-Battle-Arena-C-final-project/releases/download/v0.2.1/MBA-v0.2.1-Windows-x64.zip)
 
-Check the [Releases](../../releases) page for available versions.
+Math Battle Arena is available as a pre-built Windows game.
+No compilation or Visual Studio installation is required.
+
+### How to Play
+
+1. Download `MBA-v0.2.1-Windows-x64.zip`.
+2. Extract the ZIP file.
+3. Run the executable.
+4. Enjoy the game!
+
 
 ## Version History
 
