@@ -1,1 +1,1 @@
-# MBA-Math-Battle-Arena-C-final-project-
+# MBA-Math-Battle-Arena-C-final-project
