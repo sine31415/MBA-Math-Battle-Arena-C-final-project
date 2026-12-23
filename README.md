@@ -27,19 +27,41 @@ Players must survive multiple enemy waves, collect resources, upgrade weapons, a
 
 The project demonstrates object-oriented programming, modular software design, game state management, mathematical modeling, and graphical user interface development using C++.
 
-## Gameplay
 
-<!--
-Upload gameplay screenshots and remove the comment markers.
--->
-Gameplay
-<img width="1000" height="742" alt="arena" src="https://github.com/user-attachments/assets/a091c362-c26f-41b0-b016-34424f505eb0" />
-Shop
-<img width="996" height="747" alt="question" src="https://github.com/user-attachments/assets/ae394d99-e8c8-4eaf-8f1d-545052d27090" />
-Math chests 
-<img width="1000" height="747" alt="shop" src="https://github.com/user-attachments/assets/f0f706d6-3f18-4b4e-8762-7c6b0ffff4a3" />
-Boss Battle
-<img width="1001" height="747" alt="boss" src="https://github.com/user-attachments/assets/66f10552-fa29-4678-a375-db824d5edaac" />
+## Gameplay Showcase
+
+Explore the arena, upgrade your weapons, solve mathematical challenges,
+and defeat the final boss.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Arena Combat</h3>
+      <img width="100%" alt="Arena Combat" src="https://github.com/user-attachments/assets/a091c362-c26f-41b0-b016-34424f505eb0" />
+      <p>Real-time battles against enemy waves.</p>
+    </td>
+    <td width="50%" align="center">
+      <h3>Shop System</h3>
+      <img width="100%" alt="Shop System" src="https://github.com/user-attachments/assets/f0f706d6-3f18-4b4e-8762-7c6b0ffff4a3" />
+      <p>Purchase weapons and upgrade your abilities.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Mathematical Chests</h3>
+      <img width="100%" alt="Mathematical Chest" src="https://github.com/user-attachments/assets/ae394d99-e8c8-4eaf-8f1d-545052d27090" />
+      <p>Solve calculus problems to earn rewards.</p>
+    </td>
+    <td width="50%" align="center">
+      <h3>Boss Battle</h3>
+      <img width="100%" alt="Boss Battle" src="https://github.com/user-attachments/assets/66f10552-fa29-4678-a375-db824d5edaac" />
+      <p>Survive powerful attacks and meteor rain.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 
 
 
