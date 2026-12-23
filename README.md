@@ -231,7 +231,7 @@ Visit the [Releases](https://github.com/sine31415/MBA-Math-Battle-Arena-C-final-
 ## Contributors
 
 - [Sine](https://github.com/sine31415)
-- Project teammate
+- [Project teammate](https://github.com/Stanley040601)
 
 ## Acknowledgments
 
