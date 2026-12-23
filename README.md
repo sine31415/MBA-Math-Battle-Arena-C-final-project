@@ -32,13 +32,13 @@ The project demonstrates object-oriented programming, modular software design, g
 <!--
 Upload gameplay screenshots and remove the comment markers.
 -->
-## Gameplay
+Gameplay
 <img width="1000" height="742" alt="arena" src="https://github.com/user-attachments/assets/a091c362-c26f-41b0-b016-34424f505eb0" />
-## Shop
+Shop
 <img width="996" height="747" alt="question" src="https://github.com/user-attachments/assets/ae394d99-e8c8-4eaf-8f1d-545052d27090" />
-## Math chests 
+Math chests 
 <img width="1000" height="747" alt="shop" src="https://github.com/user-attachments/assets/f0f706d6-3f18-4b4e-8762-7c6b0ffff4a3" />
-## Boss Battle
+Boss Battle
 <img width="1001" height="747" alt="boss" src="https://github.com/user-attachments/assets/66f10552-fa29-4678-a375-db824d5edaac" />
 
 
