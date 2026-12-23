@@ -204,7 +204,7 @@ Math Battle Arena is available as a pre-built Windows game.
 No compilation or Visual Studio installation is required.
 
 ### How to Play
-
+Visit the [Releases](https://github.com/sine31415/MBA-Math-Battle-Arena-C-final-project/releases) page.
 1. Download `MBA-v0.2.1-Windows-x64.zip`.
 2. Extract the ZIP file.
 3. Run the executable.
